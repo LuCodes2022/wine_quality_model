@@ -1,4 +1,4 @@
-# Wine Intelligence 2.0
+# Wine Intelligence 3.0
 Explainable wine quality prediction and observational scenario exploration.
 
 ## Run
@@ -10,3 +10,6 @@ On Streamlit Community Cloud select `app.py` and Python 3.13 in advanced setting
 
 Dataset: https://www.kaggle.com/datasets/yasserh/wine-quality-dataset
 Training workflow: `Wine_Intelligence_V2.ipynb` (run with original WineQT.csv).
+
+## Version 3.0
+Premium interface, training-percentile fingerprint, demonstration profiles, quality gauge, candidate comparison and PDF export. The V2 model and artifacts are unchanged. Use Python 3.13 and the pinned model dependencies. Run `streamlit run app.py` after installing requirements. Demo profiles are illustrative, not independent validation examples. PDF and text reports use default search constraints.
